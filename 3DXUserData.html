@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?> 
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:widget="http://www.netvibes.com/ns/">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="apiVersion" content="1.3" />
+		<meta name="debugMode" content="true" />
+		<meta name="strictMode" content="false" />
+		<title>Person Data</title>
+		
+		<link href="https://kendo.cdn.telerik.com/themes/6.2.0/default/default-main.css" rel="stylesheet" />
+		<script type="text/javascript" src="js/jquery.min.js"></script>
+		
+		<script type="text/javascript" src="js/EIT3DXUserData.js?ver=002"></script>
+		<link rel="stylesheet" type="text/css" href="styles/EIT3DXUserData.css?ver=003"/>
+		
+		<script type="text/javascript">
+		function widgetLoading() 
+		{
+			if (widget) 
+			{
+				executeWidgetCode();
+			} 
+			else 
+			{
+				console.warn("Defered widget Loading");
+				setTimeout(widgetLoading, 100); //Wait for widget object to be added correctly
+			}
+		}
+		widgetLoading();
+		</script>
+
+	</head>
+	
+	<body>
+		
+		<div id="mainDiv" class="mainDiv" style="text-align: -webkit-center;">
+		
+			<div class="form">
+			<table class="searchTable">
+			<tr class="searchHeaderTR">
+				<td colspan="7"> <img width="30px" height="30px" src="https://3ddashboard-mono9.ssl.imc-grp.com/3dwidget/EITUserData-githup/images/unknown_user.png"> Person Query Screen </td>
+			</tr>
+			<tr style="font-family: Oswald,Calibri,Arial; font-size: 24px; background-color: #005686;">
+				<td colspan="7"> &nbsp; </td>
+			</tr>
+			<tr class="searchTR">
+				<td colspan="7" > &nbsp; </td>
+			</tr>
+			<tr class="searchTR">
+				<td> &nbsp; </td>
+				
+				<td> <label for="userName"> User Name: </label> </td>
+            	<td> <input id="userNameTextbox" /> </td>
+				
+				<td> &nbsp; </td>
+				
+				<td> <label for="collaborativeSpaceDisplay"> Collaborative Space: </label> </td>
+				<td> <div id="collaborativeSpaceDisplay"></div> </td>
+				
+				<td> &nbsp; </td>
+			</tr>
+			<tr class="searchTR">
+				<td colspan="7" > &nbsp; </td>
+			</tr>
+			<tr class="searchTR">
+				<td> &nbsp; </td>
+				<td> <label for="firstName"> First Name: </label> </td>
+				<td> <input id="firstNameTextbox" /> </td>
+				
+				<td> &nbsp; </td>
+				
+				<td> <label for="employeeNumber"> Employee Number: </label> </td>
+            	<td> <input id="employeeNumberTextbox" /> </td>
+				
+				<td> &nbsp; </td>
+			</tr>
+			<tr class="searchTR">
+				<td colspan="7"> &nbsp; </td>
+			</tr>
+			<tr>	
+				<td> &nbsp; </td>
+				
+				<td> <label for="lastName"> Last Name: </label> </td>
+            	<td> <input id="lastNameTextbox" /> </td>
+				
+				<td> &nbsp; </td>
+				
+				<td> <label for="userGroupDisplay"> User Group: </label> </td>
+				<td> <div id="userGroupDisplay"></div> </td>
+				<td> &nbsp; </td>
+			</tr>
+			<tr class="searchTR">
+				<td colspan="7"> &nbsp; </td>
+			</tr>
+			<tr class="searchTR">
+				<td> &nbsp; </td>
+				
+				<td> <label for="userEmail"> Email: </label> </td>
+            	<td> <input id="emailTextbox" /> </td>
+				
+				<td> &nbsp; </td>
+				
+				<td> <label for="statusDisplay"> Status: </label> </td>
+				<td> <div id="statusDisplay"></div> </td>
+				
+				<td> &nbsp; </td>
+			</tr>
+			<tr class="searchTR">
+				<td colspan="7" > &nbsp; </td>
+			</tr>
+			<tr>
+				<td> &nbsp; </td>
+				
+				<td> <label for="organizationDisplay"> Organization: </label> </td>
+				<td> <div id="organizationDisplay"></div> </td>
+				
+				<td> &nbsp; </td>
+				
+				<td> <label for="roleDisplay"> Role: </label> </td>
+				<td> <div id="roleDisplay"></div> </td>
+				
+				<td> &nbsp; </td>
+			</tr>
+			<tr class="searchTR">
+				<td colspan="7" > &nbsp; </td>
+			</tr>
+			<tr class="searchTR">
+				<td> &nbsp; </td>
+				
+				<td> <label for="workingEnvironmentDisplay"> Working Environment: </label> </td>
+				<td> <div id="workingEnvironmentDisplay"></div> </td>
+				
+				<td> &nbsp; </td>
+				
+				<td> <label for="productDisplay"> License: </label> </td>
+				<td> <div id="productDisplay"></div> </td>
+				
+			</tr>
+			<tr class="searchTR">
+				<td colspan="7" > &nbsp; </td>
+			</tr>
+			
+			<tr class="searchTR">
+				<td colspan="7"> &nbsp; </td>
+			</tr>
+			<tr class="searchTR">
+				<td> &nbsp; </td>
+				
+				<td colspan="5" align="right"> 
+				
+					<button type="button" id="clearBtn" onclick="clearData()" class="button buttonClear"> Clear </button>
+					<input type="submit" value=" Search " id="submitBtn" onclick="submitData()" class="button buttonSearch"> 
+					
+				</td>
+				<td> &nbsp; </td>
+			</tr>
+			<tr class="searchTR">
+				<td colspan="7"> &nbsp; </td>
+			</tr>
+			</table>
+            <br> 
+			
+			<div id="simple-tableview"></div>
+			
+		</div>
+
+		</div>
+	
+	</body>
+</html>

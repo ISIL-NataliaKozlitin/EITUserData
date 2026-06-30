@@ -1,0 +1,219 @@
+p {
+    font-family: Oswald,Calibri,Arial; 
+    font-weight: bold;
+	font-size: 18px; 
+	color: blue;
+}
+
+a {
+    font-family: Oswald,Calibri,Arial; 
+    font-weight: bold;
+	font-size: 18px; 
+	color: blue;
+}
+
+/*used in ice-cc:dualList */
+.iceSelMnyLb {
+	font-size : 14px ;
+}
+
+.typesLabel {
+	font-size: 18px; 
+	font-family: Oswald,Calibri,Arial;
+	color: #005686;
+	font-weight: bold;
+}
+
+.namesLabel {
+	font-size: 18px; 
+	font-family: Oswald,Calibri,Arial;
+	color: #005686;
+	font-weight: bold;
+}
+
+.namesTextarea {
+	font-size: 18px; 
+	font-family: Oswald,Calibri,Arial;
+	font-weight: bold;
+	
+	/*outline-style: dashed;*/
+}
+
+textarea:focus { 
+	outline: none !important;
+	border-color: #719ECE;
+	box-shadow: 0 0 10px #719ECE;
+}
+
+.tooltip {
+  position: relative;
+  display: inline-block;
+}
+
+.tooltiptext {
+  visibility: hidden;
+  width: 120px;
+  background-color: black;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 5px 0;
+
+  /* Position the tooltip */
+  position: absolute;
+  z-index: 1;
+}
+
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+}
+
+.grabbable {
+    cursor: move; /* fallback if grab cursor is unsupported */
+    cursor: grab;
+    cursor: -moz-grab;
+    cursor: -webkit-grab;
+}
+
+ /* (Optional) Apply a "closed-hand" cursor during drag operation. */
+.grabbable:active {
+    cursor: grabbing;
+    cursor: -moz-grabbing;
+    cursor: -webkit-grabbing;
+}
+
+.typesSelect {
+	font-size: 18px; 
+	font-family: Oswald,Calibri,Arial;
+	font-weight: bold;
+}
+
+
+
+.errorMsg {
+	font-weight: bold;
+	font-size: 24px; 
+	font-family: Oswald,Calibri,Arial; 
+	color: red;
+}
+
+label {
+	font-family: Oswald,Calibri,Arial; 
+	cursor: default;
+	font-weight: bold;
+	font-size: 18px;
+	color: #005686;
+	align: center;
+}
+
+.btnResearch, .btnUpdate {
+	border: solid 1px #005686; 
+	font-size: 18px; 
+	font-family: Oswald,Calibri,Arial; 
+	background-color: #005686; 
+	color: #FFFFFF;
+}
+
+#mainDiv .k-listbox {
+	width: 200px;
+	height: 250px;
+	/*padding-top: 5px;*/
+	/*padding-right: 10px;*/
+	/*padding-bottom: 5px;*/
+	padding-left: 10px;
+}
+	
+#mainDiv .k-selected {
+	/*border-color: #eb5b51;*/
+	color: white;
+	/*background-color: #005686;*/
+}
+
+.k-checkbox:checked,
+.k-checkbox.k-checked {
+    border-color: #005686;
+    color: white;
+    background-color: #005686;
+}
+
+.k-table-tbody .k-table-row.k-selected > .k-table-td,
+.k-table-list .k-table-row.k-selected {
+    background-color: #719ECE
+}
+
+h1 {
+    font-family: Oswald,Calibri,Arial; 
+    font-weight: bold;
+	font-size: 24px; 
+	color: red;
+}
+
+input[type=checkbox], input[type=radio] {
+    border: 1px solid black;
+}
+
+.k-grid td, .k-grid .k-table-td {
+
+    vertical-align: text-top;
+}
+
+div.mainDiv {
+  /*background-color: #e4f2f7;
+  width: 1400px;
+  height: 600px;*/
+  height: calc(100% - 1em);
+  width: calc(100% - 1em);
+  overflow-x: auto;
+  overflow-y: auto;
+  text-align: center;
+  padding: 10px;
+}
+
+.resultTable {
+	font-family: Oswald,Calibri,Arial; 
+    border: 1px solid #005686;
+	font-size: 18px;
+}
+
+.resultTH {
+	font-family: Oswald,Calibri,Arial; 
+	font-weight: bold;
+    border: 1px solid #005686;
+    padding: 5px;
+	background-color: #005686; 
+	color: #FFFFFF;
+	text-align: center;
+}
+
+.resultTD {
+	font-family: Oswald,Calibri,Arial; 
+    border: 1px solid #005686;
+    padding: 5px;
+}
+
+.buttonClear, .buttonSearch {
+	border: solid 1px #005686; 
+	font-size: 18px; 
+	font-family: Oswald,Calibri,Arial; 
+	background-color: #005686; 
+	color: #FFFFFF;
+}
+
+.searchHeaderTR {
+	font-family: Oswald,Calibri,Arial; 
+	font-size: 24px;
+    border: none;
+    padding: 5px;
+	background-color: #005686; 
+	color: #FFFFFF;
+}
+
+#simple-tableview .k-grid-header th {
+    background-color: #005686; 
+    color: white;             
+}
+
+/* Optional: bold headers */
+#simple-tableview .k-grid-header th .k-link {
+    font-weight: bold;
+}

@@ -1,0 +1,2 @@
+add in function clearData() clear combobox --> select blank, exception Status --> select Active
+

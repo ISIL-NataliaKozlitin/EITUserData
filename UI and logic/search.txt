@@ -1,0 +1,82 @@
+search JSON
+
+{"data": [
+{"userName": "",
+ "userEmail": "",
+ "firstName": "",
+ "lastName": "",
+ "employeeNumber": "",
+ "workingEnvironment": "",
+ "collaborativeSpace": "",
+ "organization": "",
+ "autorization": "",
+ "userGroup": "",
+ "roles": "",
+ "current": "",
+ "message": ""}
+]}
+
+EIT3DXUserData.js changes
+
+sendRequestToWS: function() 
+			{
+				//widget.body.style.cursor  = 'wait'; 
+				//document.getElementById("simple-tableview").style.visibility = "hidden";
+				//document.getElementById("submitBtn").disabled = true;
+				//document.getElementById("submitBtn").style.backgroundColor = "#b3b3b3";
+				//document.getElementById("clearBtn").disabled = true;
+				//document.getElementById("clearBtn").style.backgroundColor = "#b3b3b3";
+				
+				var inputStr = userName + "!" + userEmail + "!" + firstName + "!" + lastName + "!" + employeeNumber + "!" + workingEnvironment + "!" + collaborativeSpace + "!" + organization + "!" + autorization  + "!" + userGroup + "!" + roles + "!" + current;
+				var urlWAF = aWSHomeURL + "/resources/eitperson/person/details/" + inputStr;
+
+.....
+
+
+1. replace to new POST REST service
+
+var urlWAF = aWSHomeURL + "/resources/eitperson/person/searchPerson;
+
+2. 
+var inputStr = userName + "!" + userEmail + "!" + firstName + "!" + lastName + "!" + employeeNumber + "!" + workingEnvironment + "!" + collaborativeSpace + "!" + organization + "!" + autorization  + "!" + userGroup + "!" + roles + "!" + current;
+
+replace to JSON with format:
+
+{"data": [
+{"userName": "",
+ "userEmail": "",
+ "firstName": "",
+ "lastName": "",
+ "employeeNumber": "",
+ "workingEnvironment": "",
+ "collaborativeSpace": "",
+ "organization": "",
+ "autorization": "",
+ "userGroup": "",
+ "roles": "",
+ "current": "",
+ "message": ""}
+]}
+
+If exist value --> fill to tag value
+If value is empty --> fill empty string
+
+for example: 
+
+{"data": [
+{"userName": "nata*",
+ "userEmail": "",
+ "firstName": "",
+ "lastName": "",
+ "employeeNumber": "",
+ "workingEnvironment": "",
+ "collaborativeSpace": "",
+ "organization": "",
+ "autorization": "",
+ "userGroup": "",
+ "roles": "",
+ "current": "",
+ "message": ""}
+]}
+
+
